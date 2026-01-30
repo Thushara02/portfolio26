@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+  background: linear-gradient(135deg, #020024, #090979, #020024);
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+
+section {
+  background: #4b4747;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1100px;
+  border-radius: 12px;
+  padding: 60px;
+  box-shadow: 0 8px 20px rgba(76, 65, 65, 0.05);
+}
+
+
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: #020617;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+
+.hero-text span {
+  color: #38bdf8;
+}
+
+.hero-img {
+  width: 180px;  
+  height: 180px; 
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #38bdf8;
+}
+.hidden {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+nav ul li a.active {
+  color: #00bcd4;
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #38bdf8;
+  color: #020617;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+section {
+  padding: 80px 10%;
+}
+
+
+.skills span {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #1e293b;
+  border-radius: 20px;
+}
+
+
+.education {
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+}
+
+
+.edu-card {
+  background: #0f172a;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+}
+
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #020617;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #020617;
+  margin-top: 50px;
+}
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #000814, #001d3d, #000814);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+
+nav {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #00f5d4;
+}
+
+
+.education {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+.education h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+
+.edu-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.edu-table th {
+  background: #1f2ad4;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+.edu-table td {
+  background: rgba(0, 245, 212, 0.2);
+  padding: 14px;
+  color: #fff;
+}
+
+.edu-table tr:hover td {
+  background: rgba(0, 245, 212, 0.35);
+  transition: 0.3s;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+  font-size: 14px;
+}
